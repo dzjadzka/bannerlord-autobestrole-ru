@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Module>
+  <Name value="AutoBestRole RU Localization" />
+  <Id value="AutoBestRoleRU" />
+  <Version value="v2.0.1-ru1" />
+  <DependedModules>
+    <DependedModule Id="AutoBestRole" />
+  </DependedModules>
+</Module>

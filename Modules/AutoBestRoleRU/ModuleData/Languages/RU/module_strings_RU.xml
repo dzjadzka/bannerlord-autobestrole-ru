@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='utf-8'?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Русский" />
+  </tags>
+  <strings>
+    <string id="abr_mod_name" text="Auto Best Role" />
+    <string id="abr_general_group" text="Общие настройки" />
+    <string id="abr_enable_auto" text="Включить автоматическое назначение" />
+    <string id="abr_enable_auto_hint" text="Глобально включает или отключает автоматическое назначение ролей." />
+    <string id="abr_skip_player_party" text="Пропустить отряд игрока" />
+    <string id="abr_skip_player_party_hint" text="Если включено, мод НЕ будет автоматически назначать роли в собственном отряде игрока." />
+    <string id="abr_msg_disabled" text="Отключено" />
+    <string id="abr_msg_player_clan_only" text="Только клан игрока" />
+    <string id="abr_msg_all_clans" text="Все кланы" />
+    <string id="abr_enable_battle_auto_assign" text="Включить автоназначение в бою" />
+    <string id="abr_enable_battle_auto_assign_hint" text="Автоматически назначает капитанов и героев-воинов на экране боевого порядка с учетом снаряжения." />
+    <string id="abr_assignment_interval" text="Интервал проверки назначений (часы)" />
+    <string id="abr_assignment_interval_hint" text="Как часто (в игровых часах) проверять и автоматически переназначать роли." />
+    <string id="abr_messages_group" text="Сообщения" />
+    <string id="abr_auto_assign_messages" text="Сообщения автоназначения" />
+    <string id="abr_thresholds_group" text="Пороги навыков" />
+    <string id="abr_threshold_quartermaster" text="Минимальный навык управления" />
+    <string id="abr_threshold_quartermaster_hint" text="Минимальный навык управления, необходимый для назначения роли квартирмейстера." />
+    <string id="abr_threshold_scout" text="Минимальный навык разведки" />
+    <string id="abr_threshold_scout_hint" text="Минимальный навык разведки, необходимый для назначения роли разведчика." />
+    <string id="abr_threshold_surgeon" text="Минимальный навык медицины" />
+    <string id="abr_threshold_surgeon_hint" text="Минимальный навык медицины, необходимый для назначения роли хирурга." />
+    <string id="abr_threshold_engineer" text="Минимальный навык инженерии" />
+    <string id="abr_threshold_engineer_hint" text="Минимальный навык инженерии, необходимый для назначения роли инженера." />
+    <string id="mod_started" text="Мод AutoBestRole успешно загружен." />
+    <string id="abr_battle_auto_assigned" text="✓ Автоназначение успешно завершено" />
+    <string id="abr_player_forced_general" text="✓ Игрок принудительно назначен генералом в миссии" />
+  </strings>
+</base>
